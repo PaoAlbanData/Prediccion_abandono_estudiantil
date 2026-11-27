@@ -99,7 +99,7 @@ Más allá de la predicción, el análisis permite comprender qué factores infl
 
 ## Autora
 
-**Paola Alban**  
+**Paola Albán**  
 Perfil orientado a Data Analytics, Business Intelligence y Machine Learning aplicado.
 
 GitHub: [PaoAlbanData](https://github.com/PaoAlbanData)
